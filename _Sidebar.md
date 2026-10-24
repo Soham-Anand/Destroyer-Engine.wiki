@@ -1,26 +1,26 @@
 ### S2-Engine Wiki
 
 **Learning Base**
-- [[Learning Base 00 Start Here|00 Start Here]]
-- [[Learning Base 01 Engine Fundamentals|01 Engine Fundamentals]]
-- [[Learning Base 02 Thermodynamics and Cycles|02 Thermodynamics]]
-- [[Learning Base 03 Engine Calculations|03 Calculations]]
-- [[Learning Base 04 Materials and Manufacturing|04 Materials]]
-- [[Learning Base 05 Thermal Management|05 Thermal]]
-- [[Learning Base 06 CAD and Design Process|06 CAD]]
-- [[Learning Base 07 Research Papers and References|07 References]]
-- [[Learning Base cheat sheet|Cheat Sheet]]
-- [[Learning Base worked examples|Worked Examples]]
-- [[Learning Base common mistakes|Common Mistakes]]
-- [[Learning Base glossary|Glossary]]
-- [[Learning Base exercises|Exercises]]
+- [00 Start Here](/Soham-Anand/S2-Engine/wiki/Learning-Base-00-Start-Here)
+- [01 Engine Fundamentals](/Soham-Anand/S2-Engine/wiki/Learning-Base-01-Engine-Fundamentals)
+- [02 Thermodynamics](/Soham-Anand/S2-Engine/wiki/Learning-Base-02-Thermodynamics-and-Cycles)
+- [03 Calculations](/Soham-Anand/S2-Engine/wiki/Learning-Base-03-Engine-Calculations)
+- [04 Materials](/Soham-Anand/S2-Engine/wiki/Learning-Base-04-Materials-and-Manufacturing)
+- [05 Thermal](/Soham-Anand/S2-Engine/wiki/Learning-Base-05-Thermal-Management)
+- [06 CAD](/Soham-Anand/S2-Engine/wiki/Learning-Base-06-CAD-and-Design-Process)
+- [07 References](/Soham-Anand/S2-Engine/wiki/Learning-Base-07-Research-Papers-and-References)
+- [Cheat Sheet](/Soham-Anand/S2-Engine/wiki/Learning-Base-cheat-sheet)
+- [Worked Examples](/Soham-Anand/S2-Engine/wiki/Learning-Base-worked-examples)
+- [Common Mistakes](/Soham-Anand/S2-Engine/wiki/Learning-Base-common-mistakes)
+- [Glossary](/Soham-Anand/S2-Engine/wiki/Learning-Base-glossary)
+- [Exercises](/Soham-Anand/S2-Engine/wiki/Learning-Base-exercises)
 
 **Project Base**
-- [[Project Base Specifications|Specifications]]
-- [[Project Base Constraints|Constraints]]
-- [[Project Base Architecture|Architecture]]
-- [[Project Base Mechanical Systems|Mechanical Systems]]
-- [[Project Base Materials|Materials]]
-- [[Project Base CAD Pipeline|CAD Pipeline]]
-- [[Project Base Calculations|Calculations]]
-- [[Project Base Simulation Plan|Simulation Plan]]
+- [Specifications](/Soham-Anand/S2-Engine/wiki/Project-Base-Specifications)
+- [Constraints](/Soham-Anand/S2-Engine/wiki/Project-Base-Constraints)
+- [Architecture](/Soham-Anand/S2-Engine/wiki/Project-Base-Architecture)
+- [Mechanical Systems](/Soham-Anand/S2-Engine/wiki/Project-Base-Mechanical-Systems)
+- [Materials](/Soham-Anand/S2-Engine/wiki/Project-Base-Materials)
+- [CAD Pipeline](/Soham-Anand/S2-Engine/wiki/Project-Base-CAD-Pipeline)
+- [Calculations](/Soham-Anand/S2-Engine/wiki/Project-Base-Calculations)
+- [Simulation Plan](/Soham-Anand/S2-Engine/wiki/Project-Base-Simulation-Plan)
