@@ -1,4 +1,4 @@
-# Architecture — S2-Engine
+# Architecture — Destroyer-Engine
 
 ## Layout (TBD)
 - Inline-4 (candidate) or other; final layout TBD.

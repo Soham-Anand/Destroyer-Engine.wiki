@@ -15,7 +15,7 @@ Two big families:
 - **Spark-ignition (SI)** — petrol/gasoline/ethanol. Fuel + air mixed, ignited by a spark plug. Otto cycle.
 - **Compression-ignition (CI)** — diesel. Air compressed until hot; fuel injected, auto-ignites. Diesel cycle.
 
-S2-Engine is an **ethanol (E100) SI** concept → Otto cycle.
+Destroyer-Engine is an **ethanol (E100) SI** concept → Otto cycle.
 
 ## 2. The Four-Stroke Cycle (Otto)
 
@@ -61,7 +61,7 @@ Key positions:
 ## 5. 2-Stroke vs 4-Stroke (contrast)
 
 2-stroke completes a cycle in one revolution; simpler, lighter, dirtier, less efficient at
-part load. S2-Engine targets 4-stroke for efficiency and emissions compatibility with
+part load. Destroyer-Engine targets 4-stroke for efficiency and emissions compatibility with
 ethanol.
 
 ## 6. Ethanol (E100) Specifics

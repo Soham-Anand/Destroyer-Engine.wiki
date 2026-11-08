@@ -33,7 +33,7 @@ Size radiator by Q and ΔT_air, with fan airflow. Include safety margin.
 - Compressed air heats up; intercooler reduces charge temp → density ↑, knock ↓.
 - Target charge temp < 50–60°C for performance.
 
-## 6. Turbo Considerations (S2-01T)
+## 6. Turbo Considerations (Destroyer-01(T))
 
 - Turbo adds heat to exhaust and intake; EGT limits (turbine ~950°C max for petrol, ethanol maybe similar).
 - Oil/water-cooled turbo bearings.

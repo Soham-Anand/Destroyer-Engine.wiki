@@ -1,4 +1,4 @@
-# CAD Pipeline — S2-Engine
+# CAD Pipeline — Destroyer-Engine
 
 ## Pipeline
 Concept → parametric model → component parts → assembly → interference check → 2D drawings → BOM.

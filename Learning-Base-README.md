@@ -1,4 +1,4 @@
-# Learning — S2-Engine Knowledge Base
+# Learning — Destroyer-Engine Knowledge Base
 
 This directory collects the **engineering knowledge, theory, calculations, and references**
 needed to understand both this repository and the broader field of internal combustion

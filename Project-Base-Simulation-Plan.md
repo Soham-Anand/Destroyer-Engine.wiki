@@ -1,4 +1,4 @@
-# Simulation Plan — S2-Engine
+# Simulation Plan — Destroyer-Engine
 
 FEA / thermal / CFD studies live under `Simulation/`.
 

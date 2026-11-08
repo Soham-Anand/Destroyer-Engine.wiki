@@ -1,4 +1,4 @@
-# Materials Selection — S2-01
+# Materials Selection — Destroyer-01
 
 See `Learning/04-Materials-and-Manufacturing.md` for trade-offs.
 

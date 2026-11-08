@@ -57,7 +57,7 @@ Equivalence ratio φ = (A/F)_stoich / (A/F)_actual. φ=1 stoich; φ<1 lean; φ>1
 ## 5. Diesel Cycle (contrast)
 
 Compression ratio higher (14–20), no throttle (quantity control), higher efficiency but
-NOx/particulates. Not S2-Engine's path, but useful reference.
+NOx/particulates. Not Destroyer-Engine's path, but useful reference.
 
 ## 6. Atkinson / Miller Cycles
 

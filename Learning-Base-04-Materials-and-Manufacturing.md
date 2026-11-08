@@ -11,7 +11,7 @@
 | Cast aluminum (A356 etc.) | Light, good conductivity, common | More expensive, lower stiffness, liner needed |
 | Compacted graphite iron (CGI) | Stronger than grey iron, lighter | Cost, machining difficulty |
 
-S2-Engine leaning: **aluminum block with cast-in or pressed iron liners** for mass; aluminum head.
+Destroyer-Engine leaning: **aluminum block with cast-in or pressed iron liners** for mass; aluminum head.
 
 ## 2. Crankshaft
 

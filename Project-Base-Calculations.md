@@ -1,4 +1,4 @@
-# Calculations — S2-Engine
+# Calculations — Destroyer-Engine
 
 - `Calculations/calculations.py` — reusable SI formulas + worked example.
 - Hand calculations and spreadsheets to be added under `Calculations/`.

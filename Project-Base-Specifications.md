@@ -1,9 +1,9 @@
-# S2-01 Specification (Ethanol, E100) — Draft
+# Destroyer-01 Specification (Ethanol, E100) — Draft
 
 Status: conceptual / TBD. Values are placeholders until calculated, simulated, or measured.
 
 ## Identity
-- Engine code: S2-01
+- Engine code: Destroyer-01
 - Fuel: Ethanol (E100) [defined]
 - Cycle: 4-stroke spark-ignition (Otto) [defined]
 - Cooling: liquid-cooled [defined]

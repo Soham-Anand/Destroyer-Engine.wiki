@@ -1,6 +1,6 @@
-# Welcome to the S2-Engine Wiki
+# Welcome to the Destroyer-Engine Wiki
 
-**S2-Engine** is an independent internal combustion engine design and engineering project.
+**Destroyer-Engine** is an independent internal combustion engine design and engineering project.
 This wiki hosts all learning material and project documentation. The repository itself
 stays focused on CAD models, calculations, and code.
 
@@ -20,8 +20,8 @@ Engineering knowledge you need to understand engines and this project:
 Start here: **Learning Base → 00-Start-Here**
 
 ### 🛠️ Project Base
-How the Learning Base is applied to S2-Engine:
-- Specifications (S2-01, ethanol E100)
+How the Learning Base is applied to Destroyer-Engine:
+- Specifications (Destroyer-01, ethanol E100)
 - Engineering constraints and targets
 - Architecture and system interfaces
 - Mechanical systems and component choices
